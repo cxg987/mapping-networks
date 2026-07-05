@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pdfinfo \"Mapping Networks.pdf\")",
+      "Bash(python3 -c ' *)",
+      "Read(//tmp/**)",
+      "Bash(curl -sL \"https://arxiv.org/html/2602.19134v1\" -o paper.html)",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(python3 -c \"import torch; print\\('torch', torch.__version__\\)\")",
+      "Bash(mkdir -p mapnet scripts tests)",
+      "Bash(python3 -c \"import pytest; print\\('pytest', pytest.__version__\\)\")",
+      "Bash(python3 -c \"import torchvision; print\\('torchvision', torchvision.__version__\\)\")",
+      "Bash(pip install *)",
+      "Bash(python3 -m pytest tests/test_targets.py -q)",
+      "Bash(python3 *)",
+      "Bash(nohup python3 scripts/run_mnist.py --target cnn2 --dataset mnist --latent-dim 2048 --epochs 3 --lr 5e-3 --limit-train 10000)",
+      "Bash(echo \"started pid $!\")",
+      "Bash(git -C . rev-parse --is-inside-work-tree)"
+    ]
+  }
+}
